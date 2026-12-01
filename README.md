@@ -1,3 +1,5 @@
+<p align="center"><img src="apps/web/public/logo.svg" alt="QRIMS logo" width="96" height="96"></p>
+
 # QR Inventory Management System (QRIMS)
 
 [![Backend CI](https://github.com/samuelj90/qrims/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/samuelj90/qrims/actions/workflows/backend-ci.yml)
